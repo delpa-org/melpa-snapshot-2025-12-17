@@ -1,0 +1,15 @@
+ • Building package kerl (from github:correl/kerl.el)...
+Updating /mnt/store/melpa/working/kerl/
+Checking out 1732ee26213f021bf040919c45ad276aafcaae14
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/kerl/
+  to /tmp/kerl4VP6oG/kerl-20150424.2005
+    kerl.el -> kerl.el
+Created kerl-20150424.2005.tar containing:
+  kerl-20150424.2005/
+  kerl-20150424.2005/kerl-pkg.el
+  kerl-20150424.2005/kerl.el
+ ✓ Success:
+  2025-12-17T01:11:47+0000  kerl-20150424.2005.entry
+  2025-12-17T01:11:47+0000  kerl-20150424.2005.tar
+Built kerl in 4.570s, finished at 2025-12-17T01:11:49+0000

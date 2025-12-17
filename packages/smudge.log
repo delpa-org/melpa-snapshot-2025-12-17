@@ -1,0 +1,33 @@
+ • Building package smudge (from github:danielfm/smudge)...
+Updating /mnt/store/melpa/working/smudge/
+Checking out 422e2b78e7d56ab77815c38d01d2f22ea2472965
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/smudge/
+  to /tmp/smudgekxfS0Q/smudge-20250806.1826
+    smudge-api.el -> smudge-api.el
+    smudge-apple.el -> smudge-apple.el
+    smudge-connect.el -> smudge-connect.el
+    smudge-controller.el -> smudge-controller.el
+    smudge-dbus.el -> smudge-dbus.el
+    smudge-device-select.el -> smudge-device-select.el
+    smudge-playlist.el -> smudge-playlist.el
+    smudge-remote.el -> smudge-remote.el
+    smudge-track.el -> smudge-track.el
+    smudge.el -> smudge.el
+Created smudge-20250806.1826.tar containing:
+  smudge-20250806.1826/
+  smudge-20250806.1826/smudge-api.el
+  smudge-20250806.1826/smudge-apple.el
+  smudge-20250806.1826/smudge-connect.el
+  smudge-20250806.1826/smudge-controller.el
+  smudge-20250806.1826/smudge-dbus.el
+  smudge-20250806.1826/smudge-device-select.el
+  smudge-20250806.1826/smudge-pkg.el
+  smudge-20250806.1826/smudge-playlist.el
+  smudge-20250806.1826/smudge-remote.el
+  smudge-20250806.1826/smudge-track.el
+  smudge-20250806.1826/smudge.el
+ ✓ Success:
+  2025-12-17T01:36:54+0000  smudge-20250806.1826.entry
+  2025-12-17T01:36:54+0000  smudge-20250806.1826.tar
+Built smudge in 3.255s, finished at 2025-12-17T01:36:55+0000

@@ -1,0 +1,17 @@
+ • Building package flyparens (from github:jiyoo/flyparens)...
+Updating /mnt/store/melpa/working/flyparens/
+Checking out af9b8cfd647d0e5f97684d613dc2eea7cfc19398
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/flyparens/
+  to /tmp/flyparens6jWWIE/flyparens-20140723.1846
+    flyparens-config-example-1.el -> flyparens-config-example-1.el
+    flyparens.el -> flyparens.el
+Created flyparens-20140723.1846.tar containing:
+  flyparens-20140723.1846/
+  flyparens-20140723.1846/flyparens-config-example-1.el
+  flyparens-20140723.1846/flyparens-pkg.el
+  flyparens-20140723.1846/flyparens.el
+ ✓ Success:
+  2025-12-17T00:59:29+0000  flyparens-20140723.1846.entry
+  2025-12-17T00:59:29+0000  flyparens-20140723.1846.tar
+Built flyparens in 2.620s, finished at 2025-12-17T00:59:30+0000

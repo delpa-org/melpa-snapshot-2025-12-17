@@ -1,0 +1,15 @@
+ • Building package gptel-fn-complete (from github:mwolson/gptel-fn-complete)...
+Updating /mnt/store/melpa/working/gptel-fn-complete/
+Checking out 6970dfa5c123f420ab06b99be012a222e792b019
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/gptel-fn-complete/
+  to /tmp/gptel-fn-completejs15i1/gptel-fn-complete-20250317.1805
+    gptel-fn-complete.el -> gptel-fn-complete.el
+Created gptel-fn-complete-20250317.1805.tar containing:
+  gptel-fn-complete-20250317.1805/
+  gptel-fn-complete-20250317.1805/gptel-fn-complete-pkg.el
+  gptel-fn-complete-20250317.1805/gptel-fn-complete.el
+ ✓ Success:
+  2025-12-17T01:03:01+0000  gptel-fn-complete-20250317.1805.entry
+  2025-12-17T01:03:01+0000  gptel-fn-complete-20250317.1805.tar
+Built gptel-fn-complete in 2.991s, finished at 2025-12-17T01:03:02+0000

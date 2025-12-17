@@ -1,0 +1,15 @@
+ • Building package redis (from github:emacs-pe/redis.el)...
+Updating /mnt/store/melpa/working/redis/
+Checking out 84382456beae70677aed2f9558a0b446f8ccc17a
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/redis/
+  to /tmp/redisiwI7mu/redis-20231111.1733
+    redis.el -> redis.el
+Created redis-20231111.1733.tar containing:
+  redis-20231111.1733/
+  redis-20231111.1733/redis-pkg.el
+  redis-20231111.1733/redis.el
+ ✓ Success:
+  2025-12-17T01:32:20+0000  redis-20231111.1733.entry
+  2025-12-17T01:32:20+0000  redis-20231111.1733.tar
+Built redis in 2.651s, finished at 2025-12-17T01:32:20+0000

@@ -1,0 +1,27 @@
+ • Building package org-node (from github:meedstrom/org-node)...
+Updating /mnt/store/melpa/working/org-node/
+Checking out 1bbcd8d644e4044befa4609b87b34737f24a410b
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/org-node/
+  to /tmp/org-nodeIt4K1W/org-node-20251209.2137
+    org-node-backlink.el -> org-node-backlink.el
+    org-node-changes.el -> org-node-changes.el
+    org-node-context.el -> org-node-context.el
+    org-node-seq.el -> org-node-seq.el
+    org-node.el -> org-node.el
+    org-node.texi -> org-node.texi
+Generating org-node.info
+Created org-node-20251209.2137.tar containing:
+  org-node-20251209.2137/
+  org-node-20251209.2137/dir
+  org-node-20251209.2137/org-node-backlink.el
+  org-node-20251209.2137/org-node-changes.el
+  org-node-20251209.2137/org-node-context.el
+  org-node-20251209.2137/org-node-pkg.el
+  org-node-20251209.2137/org-node-seq.el
+  org-node-20251209.2137/org-node.el
+  org-node-20251209.2137/org-node.info
+ ✓ Success:
+  2025-12-17T01:23:52+0000  org-node-20251209.2137.entry
+  2025-12-17T01:23:52+0000  org-node-20251209.2137.tar
+Built org-node in 6.885s, finished at 2025-12-17T01:23:53+0000

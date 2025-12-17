@@ -1,0 +1,17 @@
+ • Building package ob-mermaid (from github:arnm/ob-mermaid)...
+Updating /mnt/store/melpa/working/ob-mermaid/
+Checking out 9b64cbc4b58a8e46ae7adbaa0cedc0e7d4c2eaf9
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/ob-mermaid/
+  to /tmp/ob-mermaid9rBYpW/ob-mermaid-20250621.1655
+    ob-mermaid.el -> ob-mermaid.el
+    test-init.el -> test-init.el
+Created ob-mermaid-20250621.1655.tar containing:
+  ob-mermaid-20250621.1655/
+  ob-mermaid-20250621.1655/ob-mermaid-pkg.el
+  ob-mermaid-20250621.1655/ob-mermaid.el
+  ob-mermaid-20250621.1655/test-init.el
+ ✓ Success:
+  2025-12-17T01:21:19+0000  ob-mermaid-20250621.1655.entry
+  2025-12-17T01:21:19+0000  ob-mermaid-20250621.1655.tar
+Built ob-mermaid in 3.191s, finished at 2025-12-17T01:21:20+0000

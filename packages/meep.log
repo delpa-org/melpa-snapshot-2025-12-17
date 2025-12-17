@@ -1,0 +1,21 @@
+ • Building package meep (from codeberg:ideasman42/emacs-meep)...
+Updating /mnt/store/melpa/working/meep/
+Checking out 7326cf40194d41362044fff9fe171b7369273142
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/meep/
+  to /tmp/meeppJE8Mg/meep-20251216.648
+    meep.el -> meep.el
+Created meep-20251216.648.tar containing:
+  meep-20251216.648/
+  meep-20251216.648/meep-pkg.el
+  meep-20251216.648/meep.el
+ ✓ Success:
+  2025-12-16T02:18:23+0000  meep-20251213.1101.entry
+  2025-12-16T02:18:23+0000  meep-20251213.1101.tar
+  2025-12-16T03:29:48+0000  meep-20251216.325.entry
+  2025-12-16T03:29:48+0000  meep-20251216.325.tar
+  2025-12-16T05:53:02+0000  meep-20251216.431.entry
+  2025-12-16T05:53:02+0000  meep-20251216.431.tar
+  2025-12-17T01:16:37+0000  meep-20251216.648.entry
+  2025-12-17T01:16:37+0000  meep-20251216.648.tar
+Built meep in 4.103s, finished at 2025-12-17T01:16:38+0000

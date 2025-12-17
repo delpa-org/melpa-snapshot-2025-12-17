@@ -1,0 +1,19 @@
+ • Building package magit-section (from github:magit/magit)...
+Updating /mnt/store/melpa/working/magit-section/
+Checking out 0749e8b6fc3573f823cb28051ff57692fbfdaf4f
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/magit-section/
+  to /tmp/magit-sectionlzlMpq/magit-section-20251215.1842
+  ! lisp/magit-section.el -> magit-section.el
+  ! docs/magit-section.texi -> magit-section.texi
+Generating magit-section.info
+Created magit-section-20251215.1842.tar containing:
+  magit-section-20251215.1842/
+  magit-section-20251215.1842/dir
+  magit-section-20251215.1842/magit-section-pkg.el
+  magit-section-20251215.1842/magit-section.el
+  magit-section-20251215.1842/magit-section.info
+ ✓ Success:
+  2025-12-17T01:15:40+0000  magit-section-20251215.1842.entry
+  2025-12-17T01:15:40+0000  magit-section-20251215.1842.tar
+Built magit-section in 5.898s, finished at 2025-12-17T01:15:41+0000

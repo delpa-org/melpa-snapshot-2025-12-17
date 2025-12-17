@@ -1,0 +1,29 @@
+ • Building package corfu (from github:minad/corfu)...
+Updating /mnt/store/melpa/working/corfu/
+Checking out 535bf9c2385a894f39ec7308ed45dfba48ab8dcd
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/corfu/
+  to /tmp/corfuJ3CuFS/corfu-20251216.1208
+    corfu.el -> corfu.el
+  ! extensions/corfu-echo.el -> corfu-echo.el
+  ! extensions/corfu-history.el -> corfu-history.el
+  ! extensions/corfu-indexed.el -> corfu-indexed.el
+  ! extensions/corfu-info.el -> corfu-info.el
+  ! extensions/corfu-popupinfo.el -> corfu-popupinfo.el
+  ! extensions/corfu-quick.el -> corfu-quick.el
+Created corfu-20251216.1208.tar containing:
+  corfu-20251216.1208/
+  corfu-20251216.1208/corfu-echo.el
+  corfu-20251216.1208/corfu-history.el
+  corfu-20251216.1208/corfu-indexed.el
+  corfu-20251216.1208/corfu-info.el
+  corfu-20251216.1208/corfu-pkg.el
+  corfu-20251216.1208/corfu-popupinfo.el
+  corfu-20251216.1208/corfu-quick.el
+  corfu-20251216.1208/corfu.el
+ ✓ Success:
+  2025-12-16T11:22:03+0000  corfu-20251214.1852.entry
+  2025-12-16T11:22:03+0000  corfu-20251214.1852.tar
+  2025-12-17T00:45:39+0000  corfu-20251216.1208.entry
+  2025-12-17T00:45:39+0000  corfu-20251216.1208.tar
+Built corfu in 3.328s, finished at 2025-12-17T00:45:40+0000

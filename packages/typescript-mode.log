@@ -1,0 +1,17 @@
+ • Building package typescript-mode (from github:emacs-typescript/typescript.el)...
+Updating /mnt/store/melpa/working/typescript-mode/
+Checking out 481df3ad2cdf569d8e6697679669ff6206fbd2f9
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/typescript-mode/
+  to /tmp/typescript-mode1IkgmF/typescript-mode-20250118.2056
+    typescript-mode-test-utilities.el -> typescript-mode-test-utilities.el
+    typescript-mode.el -> typescript-mode.el
+Created typescript-mode-20250118.2056.tar containing:
+  typescript-mode-20250118.2056/
+  typescript-mode-20250118.2056/typescript-mode-pkg.el
+  typescript-mode-20250118.2056/typescript-mode-test-utilities.el
+  typescript-mode-20250118.2056/typescript-mode.el
+ ✓ Success:
+  2025-12-17T01:42:33+0000  typescript-mode-20250118.2056.entry
+  2025-12-17T01:42:33+0000  typescript-mode-20250118.2056.tar
+Built typescript-mode in 4.495s, finished at 2025-12-17T01:42:34+0000

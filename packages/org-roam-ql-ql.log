@@ -1,0 +1,15 @@
+ • Building package org-roam-ql-ql (from github:ahmed-shariff/org-roam-ql)...
+Updating /mnt/store/melpa/working/org-roam-ql-ql/
+Checking out cdf6b11279783346607542dfac07c74d8651a650
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/org-roam-ql-ql/
+  to /tmp/org-roam-ql-qla54D45/org-roam-ql-ql-20251030.2042
+    org-roam-ql-ql.el -> org-roam-ql-ql.el
+Created org-roam-ql-ql-20251030.2042.tar containing:
+  org-roam-ql-ql-20251030.2042/
+  org-roam-ql-ql-20251030.2042/org-roam-ql-ql-pkg.el
+  org-roam-ql-ql-20251030.2042/org-roam-ql-ql.el
+ ✓ Success:
+  2025-12-17T01:24:22+0000  org-roam-ql-ql-20251030.2042.entry
+  2025-12-17T01:24:22+0000  org-roam-ql-ql-20251030.2042.tar
+Built org-roam-ql-ql in 3.040s, finished at 2025-12-17T01:24:23+0000

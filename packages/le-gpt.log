@@ -1,0 +1,43 @@
+ • Building package le-gpt (from github:AnselmC/le-gpt.el)...
+Updating /mnt/store/melpa/working/le-gpt/
+Checking out a05675c3855fe9a5fd3e4a14b9737df22fcfddbe
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/le-gpt/
+  to /tmp/le-gpt0fq6KR/le-gpt-20251203.1304
+    le-gpt-buffer-list.el -> le-gpt-buffer-list.el
+    le-gpt-chat-persistence.el -> le-gpt-chat-persistence.el
+    le-gpt-chat.el -> le-gpt-chat.el
+    le-gpt-completion.el -> le-gpt-completion.el
+    le-gpt-consult.el -> le-gpt-consult.el
+    le-gpt-context-buffers.el -> le-gpt-context-buffers.el
+    le-gpt-context-files.el -> le-gpt-context-files.el
+    le-gpt-context-history.el -> le-gpt-context-history.el
+    le-gpt-context-lang.el -> le-gpt-context-lang.el
+    le-gpt-context-utils.el -> le-gpt-context-utils.el
+    le-gpt-context.el -> le-gpt-context.el
+    le-gpt-core.el -> le-gpt-core.el
+    le-gpt-transform.el -> le-gpt-transform.el
+    le-gpt.el -> le-gpt.el
+    le-gpt.py -> le-gpt.py
+Created le-gpt-20251203.1304.tar containing:
+  le-gpt-20251203.1304/
+  le-gpt-20251203.1304/le-gpt-buffer-list.el
+  le-gpt-20251203.1304/le-gpt-chat-persistence.el
+  le-gpt-20251203.1304/le-gpt-chat.el
+  le-gpt-20251203.1304/le-gpt-completion.el
+  le-gpt-20251203.1304/le-gpt-consult.el
+  le-gpt-20251203.1304/le-gpt-context-buffers.el
+  le-gpt-20251203.1304/le-gpt-context-files.el
+  le-gpt-20251203.1304/le-gpt-context-history.el
+  le-gpt-20251203.1304/le-gpt-context-lang.el
+  le-gpt-20251203.1304/le-gpt-context-utils.el
+  le-gpt-20251203.1304/le-gpt-context.el
+  le-gpt-20251203.1304/le-gpt-core.el
+  le-gpt-20251203.1304/le-gpt-pkg.el
+  le-gpt-20251203.1304/le-gpt-transform.el
+  le-gpt-20251203.1304/le-gpt.el
+  le-gpt-20251203.1304/le-gpt.py
+ ✓ Success:
+  2025-12-17T01:13:07+0000  le-gpt-20251203.1304.entry
+  2025-12-17T01:13:07+0000  le-gpt-20251203.1304.tar
+Built le-gpt in 3.317s, finished at 2025-12-17T01:13:08+0000

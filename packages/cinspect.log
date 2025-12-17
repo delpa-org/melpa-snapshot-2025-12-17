@@ -1,0 +1,15 @@
+ • Building package cinspect (from github:inlinestyle/cinspect-mode)...
+Updating /mnt/store/melpa/working/cinspect/
+Checking out 4e199a90f89b335cccda1518aa0963e0a1d4fbab
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/cinspect/
+  to /tmp/cinspectQC6Y20/cinspect-20150716.233
+    cinspect.el -> cinspect.el
+Created cinspect-20150716.233.tar containing:
+  cinspect-20150716.233/
+  cinspect-20150716.233/cinspect-pkg.el
+  cinspect-20150716.233/cinspect.el
+ ✓ Success:
+  2025-12-17T00:42:31+0000  cinspect-20150716.233.entry
+  2025-12-17T00:42:31+0000  cinspect-20150716.233.tar
+Built cinspect in 3.061s, finished at 2025-12-17T00:42:32+0000

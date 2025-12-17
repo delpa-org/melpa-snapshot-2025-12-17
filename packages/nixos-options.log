@@ -1,0 +1,15 @@
+ • Building package nixos-options (from github:nix-community/nix-emacs)...
+Updating /mnt/store/melpa/working/nixos-options/
+Checking out 045825c2e1cf0a4fb0a472e72c1dae8f55202cef
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/nixos-options/
+  to /tmp/nixos-optionsjGALmK/nixos-options-20160209.1841
+    nixos-options.el -> nixos-options.el
+Created nixos-options-20160209.1841.tar containing:
+  nixos-options-20160209.1841/
+  nixos-options-20160209.1841/nixos-options-pkg.el
+  nixos-options-20160209.1841/nixos-options.el
+ ✓ Success:
+  2025-12-17T01:19:59+0000  nixos-options-20160209.1841.entry
+  2025-12-17T01:19:59+0000  nixos-options-20160209.1841.tar
+Built nixos-options in 2.971s, finished at 2025-12-17T01:20:00+0000

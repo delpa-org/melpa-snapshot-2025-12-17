@@ -1,0 +1,25 @@
+ • Building package gnuplot (from github:emacs-gnuplot/gnuplot)...
+Updating /mnt/store/melpa/working/gnuplot/
+Checking out 43e9674b869475b1c2a32f045c167673eb2faae0
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/gnuplot/
+  to /tmp/gnuplot1GVtL4/gnuplot-20250724.1531
+    gnuplot.el -> gnuplot.el
+    gnuplot-gui.el -> gnuplot-gui.el
+    gnuplot-context.el -> gnuplot-context.el
+    gnuplot-eldoc.el -> gnuplot-eldoc.el
+    gnuplot.texi -> gnuplot.texi
+Generating gnuplot.info
+Created gnuplot-20250724.1531.tar containing:
+  gnuplot-20250724.1531/
+  gnuplot-20250724.1531/dir
+  gnuplot-20250724.1531/gnuplot-context.el
+  gnuplot-20250724.1531/gnuplot-eldoc.el
+  gnuplot-20250724.1531/gnuplot-gui.el
+  gnuplot-20250724.1531/gnuplot-pkg.el
+  gnuplot-20250724.1531/gnuplot.el
+  gnuplot-20250724.1531/gnuplot.info
+ ✓ Success:
+  2025-12-17T01:02:14+0000  gnuplot-20250724.1531.entry
+  2025-12-17T01:02:14+0000  gnuplot-20250724.1531.tar
+Built gnuplot in 13.809s, finished at 2025-12-17T01:02:15+0000

@@ -1,0 +1,15 @@
+ • Building package org-present (from github:rlister/org-present)...
+Updating /mnt/store/melpa/working/org-present/
+Checking out 4ec04e1b77dea76d7c30066ccf3200d2e0b7bee9
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/org-present/
+  to /tmp/org-presentdlX943/org-present-20220806.1847
+    org-present.el -> org-present.el
+Created org-present-20220806.1847.tar containing:
+  org-present-20220806.1847/
+  org-present-20220806.1847/org-present-pkg.el
+  org-present-20220806.1847/org-present.el
+ ✓ Success:
+  2025-12-17T01:23:59+0000  org-present-20220806.1847.entry
+  2025-12-17T01:23:59+0000  org-present-20220806.1847.tar
+Built org-present in 2.900s, finished at 2025-12-17T01:24:00+0000

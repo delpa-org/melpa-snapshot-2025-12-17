@@ -1,0 +1,15 @@
+ • Building package auctex-cluttex (from github:tsuu32/auctex-cluttex)...
+Updating /mnt/store/melpa/working/auctex-cluttex/
+Checking out 1a940892dcbe3e4874d2d60db92de1cb34a1b773
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/auctex-cluttex/
+  to /tmp/auctex-cluttexNdo3C3/auctex-cluttex-20240519.1303
+    auctex-cluttex.el -> auctex-cluttex.el
+Created auctex-cluttex-20240519.1303.tar containing:
+  auctex-cluttex-20240519.1303/
+  auctex-cluttex-20240519.1303/auctex-cluttex-pkg.el
+  auctex-cluttex-20240519.1303/auctex-cluttex.el
+ ✓ Success:
+  2025-12-17T01:50:35+0000  auctex-cluttex-20240519.1303.entry
+  2025-12-17T01:50:35+0000  auctex-cluttex-20240519.1303.tar
+Built auctex-cluttex in 2.862s, finished at 2025-12-17T01:50:36+0000

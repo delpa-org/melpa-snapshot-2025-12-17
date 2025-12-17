@@ -1,0 +1,15 @@
+ • Building package kpm-list (from github:KMahoney/kpm-list)...
+Updating /mnt/store/melpa/working/kpm-list/
+Checking out e0f5112e5ce8ec1b603f4428fa51681c68bb28f5
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/kpm-list/
+  to /tmp/kpm-listp7KvwB/kpm-list-20170924.1352
+    kpm-list.el -> kpm-list.el
+Created kpm-list-20170924.1352.tar containing:
+  kpm-list-20170924.1352/
+  kpm-list-20170924.1352/kpm-list-pkg.el
+  kpm-list-20170924.1352/kpm-list.el
+ ✓ Success:
+  2025-12-17T01:12:28+0000  kpm-list-20170924.1352.entry
+  2025-12-17T01:12:28+0000  kpm-list-20170924.1352.tar
+Built kpm-list in 2.642s, finished at 2025-12-17T01:12:29+0000

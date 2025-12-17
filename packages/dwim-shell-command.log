@@ -1,0 +1,17 @@
+ • Building package dwim-shell-command (from github:xenodium/dwim-shell-command)...
+Updating /mnt/store/melpa/working/dwim-shell-command/
+Checking out 35ca64d529987578dbbdf3f07d34310ee727b4a5
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/dwim-shell-command/
+  to /tmp/dwim-shell-commandXz61MC/dwim-shell-command-20251211.1325
+    dwim-shell-command.el -> dwim-shell-command.el
+    dwim-shell-commands.el -> dwim-shell-commands.el
+Created dwim-shell-command-20251211.1325.tar containing:
+  dwim-shell-command-20251211.1325/
+  dwim-shell-command-20251211.1325/dwim-shell-command-pkg.el
+  dwim-shell-command-20251211.1325/dwim-shell-command.el
+  dwim-shell-command-20251211.1325/dwim-shell-commands.el
+ ✓ Success:
+  2025-12-17T00:50:24+0000  dwim-shell-command-20251211.1325.entry
+  2025-12-17T00:50:24+0000  dwim-shell-command-20251211.1325.tar
+Built dwim-shell-command in 3.082s, finished at 2025-12-17T00:50:25+0000

@@ -1,0 +1,36 @@
+ • Building package ekg (from github:ahyatt/ekg)...
+Updating /mnt/store/melpa/working/ekg/
+Checking out 70036806b488d3c933e95334c99866532e21944f
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/ekg/
+  to /tmp/ekgb9f5dY/ekg-20251110.242
+    ekg-auto-save.el -> ekg-auto-save.el
+    ekg-denote.el -> ekg-denote.el
+    ekg-embedding.el -> ekg-embedding.el
+    ekg-llm.el -> ekg-llm.el
+    ekg-logseq.el -> ekg-logseq.el
+    ekg-org-roam.el -> ekg-org-roam.el
+    ekg-test-utils.el -> ekg-test-utils.el
+    ekg.el -> ekg.el
+  ! doc/doclicense.texi -> doclicense.texi
+  ! doc/ekg.texi -> ekg.texi
+Generating doclicense.info
+Generating ekg.info
+Created ekg-20251110.242.tar containing:
+  ekg-20251110.242/
+  ekg-20251110.242/dir
+  ekg-20251110.242/doclicense.info
+  ekg-20251110.242/ekg-auto-save.el
+  ekg-20251110.242/ekg-denote.el
+  ekg-20251110.242/ekg-embedding.el
+  ekg-20251110.242/ekg-llm.el
+  ekg-20251110.242/ekg-logseq.el
+  ekg-20251110.242/ekg-org-roam.el
+  ekg-20251110.242/ekg-pkg.el
+  ekg-20251110.242/ekg-test-utils.el
+  ekg-20251110.242/ekg.el
+  ekg-20251110.242/ekg.info
+ ✓ Success:
+  2025-12-17T00:51:33+0000  ekg-20251110.242.entry
+  2025-12-17T00:51:33+0000  ekg-20251110.242.tar
+Built ekg in 6.523s, finished at 2025-12-17T00:51:34+0000

@@ -1,0 +1,32 @@
+ • Building package lsp-ui (from github:emacs-lsp/lsp-ui)...
+Updating /mnt/store/melpa/working/lsp-ui/
+Checking out dcce464bc5d171daebf19009fdfbbc959bf2e7cf
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/lsp-ui/
+  to /tmp/lsp-uiDSutNx/lsp-ui-20250804.2109
+    lsp-ui-doc.el -> lsp-ui-doc.el
+    lsp-ui-flycheck.el -> lsp-ui-flycheck.el
+    lsp-ui-imenu.el -> lsp-ui-imenu.el
+    lsp-ui-peek.el -> lsp-ui-peek.el
+    lsp-ui-sideline.el -> lsp-ui-sideline.el
+    lsp-ui-util.el -> lsp-ui-util.el
+    lsp-ui.el -> lsp-ui.el
+    lsp-ui-doc.html -> lsp-ui-doc.html
+    resources => resources
+Created lsp-ui-20250804.2109.tar containing:
+  lsp-ui-20250804.2109/
+  lsp-ui-20250804.2109/lsp-ui-doc.el
+  lsp-ui-20250804.2109/lsp-ui-doc.html
+  lsp-ui-20250804.2109/lsp-ui-flycheck.el
+  lsp-ui-20250804.2109/lsp-ui-imenu.el
+  lsp-ui-20250804.2109/lsp-ui-peek.el
+  lsp-ui-20250804.2109/lsp-ui-pkg.el
+  lsp-ui-20250804.2109/lsp-ui-sideline.el
+  lsp-ui-20250804.2109/lsp-ui-util.el
+  lsp-ui-20250804.2109/lsp-ui.el
+  lsp-ui-20250804.2109/resources/
+  lsp-ui-20250804.2109/resources/lightbulb.png
+ ✓ Success:
+  2025-12-17T01:15:01+0000  lsp-ui-20250804.2109.entry
+  2025-12-17T01:15:01+0000  lsp-ui-20250804.2109.tar
+Built lsp-ui in 3.954s, finished at 2025-12-17T01:15:02+0000

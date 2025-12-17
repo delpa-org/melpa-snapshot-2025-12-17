@@ -1,0 +1,23 @@
+ • Building package borg (from github:emacscollective/borg)...
+Updating /mnt/store/melpa/working/borg/
+Checking out eea04635be203f500a9f94024416518b84649528
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/borg/
+  to /tmp/borgIIEeLY/borg-20251130.1841
+    borg-elpa.el -> borg-elpa.el
+    borg.el -> borg.el
+  ! docs/borg.texi -> borg.texi
+    borg.mk -> borg.mk
+Generating borg.info
+Created borg-20251130.1841.tar containing:
+  borg-20251130.1841/
+  borg-20251130.1841/borg-elpa.el
+  borg-20251130.1841/borg-pkg.el
+  borg-20251130.1841/borg.el
+  borg-20251130.1841/borg.info
+  borg-20251130.1841/borg.mk
+  borg-20251130.1841/dir
+ ✓ Success:
+  2025-12-17T00:39:59+0000  borg-20251130.1841.entry
+  2025-12-17T00:39:59+0000  borg-20251130.1841.tar
+Built borg in 4.974s, finished at 2025-12-17T00:40:00+0000
